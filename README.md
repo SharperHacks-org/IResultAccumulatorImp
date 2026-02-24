@@ -1,5 +1,7 @@
 ![SharperHacks logo](https://raw.githubusercontent.com/SharperHacks-org/Assets/main/Images/SHLLC-Logo.png)
-# A dotnet result accumulator class.
+# THIS PROJECT HAS BEEN MOVED TO [codeberg.org](https://codeberg.org/SharperHacks-org/IResultAccumulatorImp)
+# THIS REPO WILL BE REMOVED.
+## A dotnet result accumulator class.
 ## SharperHacks.CoreLibs.IResultAccumulatorImp
 
 Implements SharperHacks.CoreLibs.Interfaces.IResultAccumulator.
